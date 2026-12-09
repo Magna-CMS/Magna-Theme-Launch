@@ -1,0 +1,360 @@
+{
+    "format": "magna-site-kit",
+    "version": 1,
+    "pages": [
+        {
+            "title": "Home",
+            "slug": "home",
+            "status": "published",
+            "meta_title": "",
+            "meta_description": "Harbor & Pine — independent bookkeeping for small businesses.",
+            "blocks_data": [
+                {
+                    "id": "launch-sec-3",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "launch-col-2",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "launch-blk-1",
+                                    "block": "hero",
+                                    "settings": {},
+                                    "data": {
+                                        "layout": "centered",
+                                        "headline": "Bookkeeping that stays out of your way",
+                                        "subheadline": "Harbor & Pine keeps the books for cafés, studios and small shops, so you can spend the month on the business instead of the receipts.",
+                                        "cta_primary_label": "Book a call",
+                                        "cta_primary_url": "/contact",
+                                        "cta_secondary_label": "How it works",
+                                        "cta_secondary_url": "/#how"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "launch-sec-7",
+                    "type": "section",
+                    "settings": {
+                        "anchor": "how"
+                    },
+                    "columns": [
+                        {
+                            "id": "launch-col-6",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "launch-blk-4",
+                                    "block": "heading",
+                                    "settings": {},
+                                    "data": {
+                                        "level": "h2",
+                                        "text": "What we take care of",
+                                        "align": "left"
+                                    }
+                                },
+                                {
+                                    "id": "launch-blk-5",
+                                    "block": "features",
+                                    "settings": {},
+                                    "data": {
+                                        "items": "[{\"icon\": \"✓\", \"title\": \"Monthly books\", \"description\": \"Bank feeds reconciled, receipts matched and a short summary in your inbox each month.\"}, {\"icon\": \"✓\", \"title\": \"Payroll\", \"description\": \"Payslips, filings and reminders for teams of one to twenty.\"}, {\"icon\": \"✓\", \"title\": \"Year-end\", \"description\": \"Accounts and returns prepared from books that were kept properly all year.\"}]"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "launch-sec-12",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "launch-col-10",
+                            "span": 6,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "launch-blk-8",
+                                    "block": "heading",
+                                    "settings": {},
+                                    "data": {
+                                        "level": "h2",
+                                        "text": "A real person, not a ticket queue",
+                                        "align": "left"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "id": "launch-col-11",
+                            "span": 6,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "launch-blk-9",
+                                    "block": "text",
+                                    "settings": {},
+                                    "data": {
+                                        "body": "<p>Every client has one named bookkeeper who knows the business. Questions get answered by the person who did the work, usually the same day.</p><p>We work in plain language and send numbers you can read without a glossary.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "launch-sec-16",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "launch-col-15",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "launch-blk-13",
+                                    "block": "heading",
+                                    "settings": {},
+                                    "data": {
+                                        "level": "h2",
+                                        "text": "Questions",
+                                        "align": "left"
+                                    }
+                                },
+                                {
+                                    "id": "launch-blk-14",
+                                    "block": "faq",
+                                    "settings": {},
+                                    "data": {
+                                        "items": [
+                                            {
+                                                "question": "Which accounting software do you use?",
+                                                "answer": "We work in whichever package you already have, and can recommend one if you are starting fresh."
+                                            },
+                                            {
+                                                "question": "Is there a minimum contract?",
+                                                "answer": "No. Plans run month to month and you can stop with thirty days' notice."
+                                            },
+                                            {
+                                                "question": "Can you take over books that are behind?",
+                                                "answer": "Yes. We start with a catch-up project, then move to the monthly plan."
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "launch-sec-19",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "launch-col-18",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "launch-blk-17",
+                                    "block": "cta",
+                                    "settings": {},
+                                    "data": {
+                                        "headline": "Ready when you are",
+                                        "body": "A twenty-minute call is enough to see whether we are a good fit.",
+                                        "button_primary_label": "Book a call",
+                                        "button_primary_url": "/contact"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "About",
+            "slug": "about",
+            "status": "published",
+            "meta_title": "",
+            "meta_description": "Who we are and how we work.",
+            "blocks_data": [
+                {
+                    "id": "launch-sec-22",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "launch-col-21",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "launch-blk-20",
+                                    "block": "hero",
+                                    "settings": {},
+                                    "data": {
+                                        "layout": "split",
+                                        "headline": "About Harbor & Pine",
+                                        "subheadline": "A small bookkeeping practice for small businesses."
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "launch-sec-27",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "launch-col-25",
+                            "span": 8,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "launch-blk-23",
+                                    "block": "text",
+                                    "settings": {},
+                                    "data": {
+                                        "body": "<h2>How we work</h2><p>We started Harbor &amp; Pine to give owner-run businesses the kind of bookkeeping larger companies take for granted: on time, explained clearly and handled by someone who knows your name.</p><blockquote>Good books are boring. That is the point.</blockquote><p>This is demo content from the Launch theme. Replace it from the page builder.</p>"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "id": "launch-col-26",
+                            "span": 4,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "launch-blk-24",
+                                    "block": "button",
+                                    "settings": {},
+                                    "data": {
+                                        "label": "Get in touch",
+                                        "url": "/contact",
+                                        "style": "primary"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Contact",
+            "slug": "contact",
+            "status": "published",
+            "meta_title": "",
+            "meta_description": "Get in touch.",
+            "blocks_data": [
+                {
+                    "id": "launch-sec-30",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "launch-col-29",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "launch-blk-28",
+                                    "block": "hero",
+                                    "settings": {},
+                                    "data": {
+                                        "layout": "centered",
+                                        "headline": "Get in touch",
+                                        "subheadline": "Tell us a little about your business and we will reply within one working day."
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "launch-sec-33",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "launch-col-32",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "launch-blk-31",
+                                    "block": "text",
+                                    "settings": {},
+                                    "data": {
+                                        "body": "<p>Email <strong>hello@example.com</strong> or call <strong>+00 000 000 000</strong>. Add a form here with the Magna Forms plugin if you use it.</p>"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "templates": [],
+    "menus": [
+        {
+            "handle": "primary",
+            "name": "Primary navigation",
+            "tree": [
+                {
+                    "label": "Home",
+                    "type": "page",
+                    "page_slug": "home",
+                    "url": "",
+                    "target": "",
+                    "settings": {},
+                    "children": []
+                },
+                {
+                    "label": "How it works",
+                    "type": "url",
+                    "url": "/#how",
+                    "target": "",
+                    "settings": {},
+                    "children": []
+                },
+                {
+                    "label": "About",
+                    "type": "page",
+                    "page_slug": "about",
+                    "url": "",
+                    "target": "",
+                    "settings": {},
+                    "children": []
+                },
+                {
+                    "label": "Contact",
+                    "type": "page",
+                    "page_slug": "contact",
+                    "url": "",
+                    "target": "",
+                    "settings": {},
+                    "children": []
+                }
+            ]
+        }
+    ],
+    "settings": {
+        "home_page_slug": "home"
+    }
+}
