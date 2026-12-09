@@ -13,7 +13,7 @@ A clean, editorial starter theme for [Magna CMS](https://github.com/Magna-CMS/Ma
 
 ## Design tokens
 
-Change these in **Appearance** without touching code:
+Change these in the page builder's **Design** panel without touching code:
 
 | Token | Default (light / dark) |
 |---|---|
@@ -35,13 +35,14 @@ The theme ships a small starter site for a fictional bookkeeping practice: Home,
 |---|---|
 | ![Dark scheme](art/02-home-dark.png) | ![Mobile](art/04-mobile.png) |
 
-## Install
+## How to install
 
-**From the marketplace:** in your Magna admin go to **Themes → Browse marketplace**, find **Launch** and choose **Get & install** (it is free; you need a connected Magna Account). It is added to your Magna Account and installed in one step.
+1. In your Magna admin panel, open **System > Themes** and switch to the Browse marketplace tab. Your site needs a connected Magna Account (**System > Magna Account**) because free themes are added to it.
+2. Find Launch. Tick **Include demo content** if you want the Harbor & Pine starter pages, then choose **Get & install**.
+3. Launch now appears on the Installed tab. Choose **Activate** to make it your site's theme. If you skipped the demo, **Import demo content** on the same card adds the Home, About and Contact pages and the primary menu later; it never changes pages you already have.
+4. Adjust colours, content width, corner roundness and font size in the page builder's Design panel, and edit the demo pages in Magna Pages.
 
-**From a zip:** download the release zip from GitHub and upload it with **Themes → Upload theme**.
-
-Then activate it under **Themes → Installed**.
+Magna Pages 0.9 or later must be installed first (**System > Plugins > Add New Plugin**). Documentation: this README.
 
 ## Requirements
 
